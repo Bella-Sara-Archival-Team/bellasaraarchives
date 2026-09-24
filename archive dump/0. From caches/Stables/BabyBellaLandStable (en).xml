@@ -1,0 +1,126 @@
+﻿<LOCALIZABLE>
+  <TEXTS>
+    <TEXT id="txtHorseName" text="HORSENAME" size="15"/>
+    <TEXT id="txtWandHilite" text="The polisher works best after your horse has been brushed clean." size="16"/>
+    <!--Help text -->
+    <TEXT id="txtHelpTrophyRoom" text="Click to visit the trophy room." size="14"></TEXT>
+    <TEXT id="txtHelpWater" text="Click to fill the water trough for your thirsty horse." size="14"></TEXT>
+    <TEXT id="txtHelpStats" text="Keep a close eye on your horse's stats!" size="14"></TEXT>
+    <TEXT id="txtHelpPitchFork" text="Click to select. Click again to collect hay from the loft. Click once more to spread the new hay on the floor. Repeat until the floor is covered." size="14"></TEXT>
+    <TEXT id="txtHelpInspiration" text="Click for inspiration." size="14"></TEXT>
+    <TEXT id="txtHelpShovel" text="Click to select. Click again to scoop dirty hay from your stable. Remove all dirty hay to make room for the new." size="14"></TEXT>
+    <TEXT id="txtHelpApple" text="Click to choose an apple. Carry it to your horse's mouth and click again for a special treat." size="14"></TEXT>
+    <TEXT id="txtHelpOats" text="Click to scoop some oats. Click again to pour them into the feed trough in front of your horse." size="14"></TEXT>
+    <TEXT id="txtHelpBottle" text="Click to grab bottle. Click again near horses's mouth to begin feeding bottle." size="14"></TEXT>
+    <TEXT id="txtHelpWorld" text="Click to go to Bella Sara world." size="14"></TEXT>
+    <TEXT id="txtHelpHoofPick" text="Click to select hoof pick. Click again to pick the mud from each hoof." size="14"></TEXT>
+    <TEXT id="txtHelpBrush" text="Click to select a brush. Click again to gently clean the dust from your horse." size="14"></TEXT>
+    <TEXT id="txtHelpLuck" text="Click for good luck!" size="14"></TEXT>
+
+    <TEXT id="txtRollOverPitchFork" text="In with the new! Use the pitchfork to collect and spread fresh straw." size="16"></TEXT>
+    <TEXT id="txtRollOverShovel" text="Out with the old! Scoop away the soiled straw." size="16"></TEXT>
+    <TEXT id="txtShovelHilite2" text="Use the pitchfork to add new straw for your horse." size="16"></TEXT>
+    <TEXT id="txtPitchForkHilite2" text="First use the shovel to remove the soiled straw." size="16"></TEXT>
+    <TEXT id="txtOatsRollOver" text="Drag the milk bottle to your horse’s muzzle and click." size="16"></TEXT>
+
+    <TEXT id="txtFullHorse" text="HORSENAME is full." size="16"></TEXT>
+    <TEXT id="txtCleanHorse" text="HORSENAME is clean." size="16"></TEXT>
+    <TEXT id="txtCleanStable" text="The stable is clean." size="16"></TEXT>
+    <TEXT id="txtFrontHooves" text="The front hooves are clean." size="16"></TEXT>
+    <TEXT id="txtRearHooves" text="The rear hooves are clean." size="16"></TEXT>
+    <TEXT id="txtNoMoreHay" text="Well Done! No more fresh straw is needed at this time." size="16"></TEXT>
+    <TEXT id="txtBrushClean" text="HORSENAME has been brushed clean." size="16"></TEXT>
+
+    <TEXT id="txtCleanWater" text="The water has been replenished with oxygen." size="16"/>
+    <TEXT id="txtMusic" text="Your horse has been soothed." size="16"/>
+    <TEXT id="txtCleanTank" text="The water is clean and clear." size="16"/>
+    <TEXT id="txtTemperature" text="The temperature is perfect." size="16"/>
+    <TEXT id="txtBrushClean" text="Your horse has been brushed clean." size="16"/>
+    <TEXT id="txtToWorld" text="To Bella Sara World" size="16"/>
+    <TEXT id="txtStatHunger" text="HUNGER" size="14"/>
+    <TEXT id="txtStatClean" text="CLEANLINESS" size="14"/>
+    <TEXT id="txtStatHappy" text="HAPPINESS" size="14"/>
+    <TEXT id="txtInspiration01" text="Find new ways to be with others." size="60"/>
+    <TEXT id="txtInspiration414" text="Do something that makes you feel proud. Others will be proud of you too." size="45"/>
+    <TEXT id="txtInspiration415" text="Make your own choices, and let others make theirs." size="60"/>
+    <TEXT id="txtInspiration416" text="Your friendships are strong and loving." size="60"/>
+    <TEXT id="txtInspiration491" text="Close your eyes and hear the music of my heart." size="60"/>
+    <TEXT id="txtInspiration417" text="Share your thoughts and feelings in writing." size="60"/>
+    <TEXT id="txtInspiration418" text="Your way can be different without being better or worse than others." size="45"/>
+    <TEXT id="txtInspiration420" text="Believing in yourself makes things go better for you." size="45"/>
+    <TEXT id="txtInspiration453" text="Be the first to smile at someone new." size="60"/>
+    <TEXT id="txtInspiration489" text="Let your happy thoughts grow in amazing abundance." size="60"/>
+    <TEXT id="txtInspiration422" text="Pay attention to the lessons life teaches you." size="60"/>
+    <TEXT id="txtInspiration454" text="Hope is the magic that turns wishes into goals." size="45"/>
+    <TEXT id="txtInspiration436" text="You have unique gifts. Make the most of the chances they give you." size="45"/>
+    <TEXT id="txtInspiration458" text="Being kind to someone makes both of you feel good." size="45"/>
+    <TEXT id="txtInspiration475" text="Spread your joy and bring peace to the world." size="45"/>
+    <TEXT id="txtInspiration426" text="Making music creates harmony in the world." size="60"/>
+    <TEXT id="txtInspiration429" text="Enjoy every minute playing with your friends." size="60"/>
+    <TEXT id="txtInspiration478" text="You don’t have to be perfect at everything. Just know when to ask for help." size="45"/>
+    <TEXT id="txtInspiration432" text="You are smart to ask for what you need." size="60"/>
+    <TEXT id="txtInspiration433" text="You were born with a creative spirit. Let your ideas flow freely." size="45"/>
+    <TEXT id="txtInspiration434" text="Push yourself to take the first step. Be brave!" size="60"/>
+    <TEXT id="txtInspiration435" text="If someone hurts you, tell her how you feel about it." size="45"/>
+    <TEXT id="txtInspiration441" text="Change whatever you need to change to make things better." size="45"/>
+    <TEXT id="txtInspiration443" text="Forgiving others helps you let go of hurt feelings."/>
+    <TEXT id="txtInspiration480" text="Follow your heart and feel the joy we have together."/>
+    <TEXT id="txtInspiration444" text="Changing your thoughts can change your life." size="60"/>
+    <TEXT id="txtInspiration445" text="Be thankful for the happy times you share with your friends." size="45"/>
+    <TEXT id="txtInspiration437" text="The more you learn, the more you grow." size="45"/>
+    <TEXT id="txtInspiration457" text="You have the power to change things for the better." size="45"/>
+    <TEXT id="txtInspiration482" text="Trust yourself to choose the path that brings you joy and energy." size="45"/>
+    <TEXT id="txtInspiration447" text="When someone tells you she’s sorry, forgive her." size="45"/>
+    <TEXT id="txtInspiration460" text="Doing things together helps our friendship grow." size="45"/>
+    <TEXT id="txtInspiration472" text="Your natural charm is delightful." size="60"/>
+    <TEXT id="txtInspiration492" text="Have the courage to run faster than the wind." size="45"/>
+    <TEXT id="txtInspiration424" text="You can create miracles in your life. Believe it!" size="45"/>
+    <TEXT id="txtInspiration448" text="Think positive every day! Feel the bliss of joy and energy that comes with it." size="45"/>
+    <TEXT id="txtInspiration449" text="Trust yourself and you will know how to live." size="60"/>
+    <TEXT id="txtInspiration485" text="Life is a gift. Feel the bliss of joy and energy that comes with it." size="45"/>
+    <TEXT id="txtInspiration450" text="Our friendship keeps us strong and free." size="60"/>
+    <TEXT id="txtInspiration495" text="Open like a flower and show others that you are valuable." size="45"/>
+    <TEXT id="txtInspiration451" text="We can climb mountains together." size="60"/>
+    <TEXT id="txtInspiration452" text="Look at the sky. See the art that nature creates." size="45"/>
+    <TEXT id="txtInspiration459" text="Be the hero in your own story." size="60"/>
+    <TEXT id="txtInspiration462" text="I will help you to stay in a steady flow of abundance." size="45"/>
+    <TEXT id="txtInspiration466" text="A noble spirit grows from a kind and honest heart." size="45"/>
+    <TEXT id="txtInspiration467" text="Plan a sweet surprise for someone." size="60"/>
+    <TEXT id="txtInspiration486" text="Choose this moment to be more free and loving." size="60"/>
+    <TEXT id="txtInspiration442" text="Being with others and being alone can both be beautiful." size="45"/>
+    <TEXT id="txtInspiration477" text="Tell your friends your favorite wish. Then listen to theirs." size="45"/>
+    <TEXT id="txtInspiration470" text="I give you courage. Now you can release your fears." size="45"/>
+    <TEXT id="txtInspiration471" text="Do funny things that make you giggle." size="60"/>
+    <TEXT id="txtInspiration427" text="Let others see who you really are." size="60"/>
+    <TEXT id="txtInspiration469" text="It’s easier to let go of your fear if you know where it came from." size="45"/>
+    <TEXT id="txtInspiration479" text="Hope is like magic. It takes you to exciting places." size="45"/>
+    <TEXT id="txtInspiration447" text="When someone tells you she’s sorry, forgive her." size="45"/>
+    <TEXT id="txtInspiration448" text="Think positive every day! Feel the bliss of joy and energy that comes with it." size="45"/>
+    <TEXT id="txtInspiration476" text="You have the freedom to make your own dreams come true." size="60"/>
+    <TEXT id="txtInspiration476a" text="Lots of small steps make big dreams come true." size="45"></TEXT>
+    <TEXT id="txtInspiration476b" text="Be yourself, be free, and allow others the same freedom." size="45"></TEXT>
+    <TEXT id="txtInspiration484" text="You can choose to be joyful and celebrate!" size="60"/>
+    <TEXT id="txtInspiration473" text="Learning helps you choose wisely and trust your choices." size="45"/>
+    <TEXT id="txtInspiration474" text="Don’t hurry through things. Take as long as you need." size="45"/>
+    <TEXT id="txtInspiration446" text="Be the first to say you are sorry." size="60"/>
+    <TEXT id="txtInspiration481" text="You have a generous heart. Let it blossom." size="60"/>
+    <TEXT id="txtInspiration421" text="Choose friends who are positive and loving." size="60"/>
+    <TEXT id="txtInspiration497" text="Let nature give you the energy to share your love with others." size="45"/>
+    <TEXT id="txtInspiration488" text="Look for peace and you will find it all around you." size="60"/>
+    <TEXT id="txtInspiration498" text="Become the person you want to be. You will find joy along the way." size="45"/>
+    <TEXT id="txtInspiration500" text="Your heart is my heart. Our friendship is forever." size="45"></TEXT>
+    <TEXT id="txtInspiration528" text="Trust yourself and you will know how to live." size="45"></TEXT>
+    <TEXT id="txtInspiration507" text="A true friend is one of the most precious treasures." size="45"></TEXT>
+    <TEXT id="txtInspiration534" text="I will keep you safe." size="60"></TEXT>
+    <TEXT id="txtInspiration535" text="Making music creates harmony in the world." size="45"></TEXT>
+    <TEXT id="txtInspiration526" text="A warm heart can give you courage when you need it most." size="45"></TEXT>
+    <TEXT id="txtInspiration551" text="Cherish those you love. They are your greatest treasure." size="45"></TEXT>
+    <TEXT id="txtInspiration555" text="Your good character is the most precious thing you own." size="60"></TEXT>
+    <TEXT id="txtInspiration604" text="Become the person you want to be. You will find joy along the way." size="45"></TEXT>
+    <TEXT id="txtInspiration573" text="A best friend is as precious as any treasure." size="60"></TEXT>
+    <TEXT id="txtInspiration578" text="When you laugh your troubles get smaller." size="60"></TEXT>
+    <TEXT id="txtInspiration596" text="Play with me and your life will become an adventure." size="60"></TEXT>
+   
+
+  </TEXTS>
+</LOCALIZABLE>
