@@ -1,0 +1,35 @@
+﻿<?xml version='1.0' encoding='UTF-8'?>
+<ads>
+  <ad_content>
+    <!-- =================================3=============================================================== -->
+    <header>
+      <![CDATA[<p class="header">Zauberpäckchen</p>]]>
+    </header>
+    <text>
+      <![CDATA[<a href="/magicmatch.aspx"><img src="/images/Ads/bs_cottageentry_ad_matchmouse.png" align="left" /><p class="body_2">Öffne fünf von neun magischen Päckchen, von denen jedes einen tollen Preis enthält, zum Beispiel eine Puschelmaus oder einen Sternensteinotter. Wenn du dreimal den gleichen Preis findest, darfst du ihn behalten. Spiel einmal am Tag, es kostet nichts!</p></a>]]>
+    </text>
+    <!-- ================================================================================================ -->
+  </ad_content>
+  <ad_content>
+    <!-- ================================================================================================ -->
+    <header><![CDATA[<p class="header">Flickenteppich-Geschichten</p>]]></header>
+    <text>
+      <![CDATA[<a href="/bazaar.aspx?category=1"><img src="/images/Ads/bs_cottageentry_ad_maf_storybooks.png" align="left" /></a><p class="body_3">Drei ganz besondere zauberhafte Gefährten haben uns ihre Geschichte erzählt, und wir haben sie für euch aufgeschrieben. Wir möchten dir das erste Kapitel der Schlecksies-Geschichte, "Das vergessliche Mütterchen Trost", schenken, um dir die Flickenteppich-Geschichten der zauberhaften Gefährten vorzustellen. Wir hoffen, du findest die wundersamen Schlecksies genauso niedlich wie wir!</p>]]>
+    </text>
+    <!-- ================================================================================================ -->
+  </ad_content>
+  <ad_content>
+    <!-- ===============================1================================================================= -->
+    <header><![CDATA[<p class="header">Wilkommen!</p>]]></header>
+    <text>
+      <![CDATA[<img src="/images/Ads/bs_cottageentry_ad_1.png" align="left" /><p class="body_1">Das ist dein Landhaus!</p><p class="body_2">Richte dein eigenes gemütliches Online-Zuhause ein und zeige es deinen Freunden!</p><br /><p class="body_2">Wähle aus einer großen Auswahl von Dekorationen, Möbeln und Bildern für die Wände! Kauf Sachen auf dem Basar und bezahl sie mit Hufeisen!</p>]]>
+    </text>
+    <!-- ================================================================================================ -->
+  </ad_content>	
+	<ad_content>
+		<!-- ================================2================================================================ -->
+		 <header><![CDATA[<p class="header">Hufeisen!</p>]]></header>
+		 <text><![CDATA[<img src="/images/Ads/bs_cottageentry_ad_2.png" align="left" /><p class="body_1">Was sind Hufeisen?</p><p class="body_2">Mit Hufeisen kannst du tolle Sachen für dein Landhaus kaufen.</p><br /><p class="body_2">Aktiviere deine Karten auf der Bella Sara-Website. Für jede Karte gibt es Hufeisen. Glitzerkarten und Energiekarten bringen sogar noch mehr!</p>]]></text>
+	 <!-- ================================================================================================ -->
+	</ad_content>
+</ads>

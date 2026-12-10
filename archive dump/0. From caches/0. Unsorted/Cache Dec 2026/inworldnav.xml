@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<inworldnav>
+	<!-- ============================================================================================================ -->
+	<top_nav>
+		<item link="about2.aspx">Über Bella Sara</item>
+    <item link="parentguide.aspx">Für Eltern</item>
+    <item link="shop.html" pane="_self">Produkte</item>
+		<item link="help.aspx">Hilfe</item>
+	</top_nav>	
+	<!-- ============================================================================================================ -->
+	<logo link="index.aspx" />
+	<!-- ============================================================================================================ -->
+	<name_plaque link="profile.aspx" />
+	<!-- ============================================================================================================ -->
+	<main_nav>
+		<item x="193" y="25" link="myhorsestall.aspx">Mein Pferd</item>
+		<item x="280" y="25" link="flashloader_stablechooser.aspx">Zauberhafte Pferde</item>
+		<item x="387" y="28" link="map.aspx">Spiele</item>
+		<item x="493" y="28">
+			<subitem x="-38" y="33" link="../cottageentry.aspx">Mein Landhaus</subitem>
+			<subitem x="12" y="50" link="../map.aspx">Weltkarte</subitem>
+			<subitem x="62" y="33" link="../bazaar.aspx">Basar</subitem>
+		</item>
+		<item x="601" y="30">
+			<subitem x="-38" y="33" link="../journal.aspx">Mein Tagebuch</subitem>
+			<subitem x="12" y="50" link="../gallery.aspx">Meine Sachen</subitem>
+			<subitem x="62" y="33" link="../AwardsAlbum.aspx">Meine Prämien</subitem>
+		</item>
+		<item x="723" y="27" link="activate.aspx">Gib Aktivierungscodes ein</item>
+	</main_nav>		
+	<!-- ============================================================================================================ -->
+	<horseshoe_count x="877" y="51" />
+	<!-- ============================================================================================================ -->
+  <horseshoes_btn visible="false" x="0" y="0"></horseshoes_btn>
+	<logout_btn visible="true" x="877" y="99" link="logout.html">Abmelden</logout_btn>
+	<!-- ============================================================================================================ -->
+	<audio>
+		<top_nav_ro src="Flash/InWorldNav/audio/Button.Rollover.C5.mp3" />
+		<main_nav_ro src="Flash/InWorldNav/audio/Button.Rollover.Sparkle.mp3" />
+		<main_nav_pop src="Flash/InWorldNav/audio/Pop.F4.mp3" />
+		<sub_nav_ro src="Flash/InWorldNav/audio/Pop.F4.mp3" />
+		<pill_btn_ro src="Flash/InWorldNav/audio/Button.Rollover.C5.mp3" />
+	</audio>
+	<!-- ============================================================================================================ -->
+</inworldnav>
