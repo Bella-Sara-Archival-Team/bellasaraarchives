@@ -1,0 +1,10 @@
+﻿<?xml version="1.0"?>
+<root>
+	<pause>Pause</pause>
+	<play>Play</play>
+	<newshow>New Game</newshow>
+	<replay>Replay Show</replay>
+	<greatshow>Great Show!</greatshow>
+	<quit>Quit</quit>
+	<beautyeh>You created a beautiful fireworks display.</beautyeh>
+</root>
